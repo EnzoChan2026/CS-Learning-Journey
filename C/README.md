@@ -1,21 +1,50 @@
-# C Language
 
-This directory contains my C language learning notes, code examples and exercises.
+# CS-Learning-Journey
 
-## Learning Contents
+My computer science learning journey, notes, projects and reflections.
 
+**About Me**
+
+An undergraduate student majoring in Electronic Information Engineering.
+Currently building my foundations in computer science and software development.
+
+## Learning Roadmap
+
+### 1. C Language
+- [Pointer Notes](C/Pointers/what-is-pointer.md)
 - Basic Syntax
 - Data Types
-- Operators
-- Arrays
-- Pointers
 - Functions
-- Structures
-- Dynamic Memory Management
-- File Operations
+- Memory Management
 
-## Learning Goals
+### 2. Data Structures
+- Sequential Lists
+- Linked Lists
+- Stacks and Queues
+- Trees
+- Hash Tables
 
-- Understand the fundamentals of C programming.
-- Improve programming skills through practice.
-- Build a solid foundation for learning C++ and data structures.
+### 3. C++
+- C++ Basics
+- Object-Oriented Programming
+- STL
+
+### 4. Linux
+- Linux Basics
+- Linux System Programming
+- Linux Network Programming
+
+### 5. Projects
+- Personal Projects
+- Practice Projects
+
+## Learning Philosophy
+
+- Learn by understanding.
+- Practice through coding.
+- Record what I learn.
+- Build projects and improve continuously.
+
+---
+
+*Keep learning, keep building.*
